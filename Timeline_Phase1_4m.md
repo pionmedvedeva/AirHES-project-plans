@@ -16,19 +16,19 @@ gantt
     %% Adjust project start date if needed
     section Month 1
     Lightweight drone procurement & sensor rig calibration :a1, 2025-09-01, 2025-09-07
-    Drone-based data collection                           :a2, after a1, 2025-09-08, 2025-09-30
+    Drone-based data collection                           :a2, 2025-09-08, 2025-09-30
     section Months 2-3
     Chamber mechanical build                              :b1, 2025-10-01, 2025-10-15
-    Climate control systems (thermal/humidity)            :b2, after b1, 2025-10-16, 2025-10-31
-    Instrumentation & logging setup                       :b3, after b2, 2025-11-01, 2025-11-05
-    Mesh design & selection                               :b4, parallel b2, 2025-10-20, 2025-10-31
-    Bench tests in chamber                                :b5, after b3, 2025-11-06, 2025-11-25
-    Optimization & protocol lock                          :b6, after b5, 2025-11-26, 2025-11-30
+    Climate control systems (thermal/humidity)            :b2, 2025-10-16, 2025-10-31
+    Instrumentation & logging setup                       :b3, 2025-11-01, 2025-11-05
+    Mesh design & selection                               :b4, 2025-10-20, 2025-10-31
+    Bench tests in chamber                                :b5, 2025-11-06, 2025-11-25
+    Optimization & protocol lock                          :b6, 2025-11-26, 2025-11-30
     section Month 4
     Heavy-duty drone payload integration                  :c1, 2025-12-01, 2025-12-07
-    Ground power/tether tests                             :c2, after c1, 2025-12-08, 2025-12-12
-    Field trials (iterations)                             :c3, after c2, 2025-12-13, 2025-12-22
-    Documentation (video & report)                        :c4, after c3, 2025-12-23, 2025-12-30
+    Ground power/tether tests                             :c2, 2025-12-08, 2025-12-12
+    Field trials (iterations)                             :c3, 2025-12-13, 2025-12-22
+    Documentation (video & report)                        :c4, 2025-12-23, 2025-12-30
 ```
 
 ## Tabular Schedule (4 Months)
